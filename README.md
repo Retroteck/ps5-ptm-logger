@@ -1,8 +1,12 @@
 # PS5 PTM Logger
 
-A read-only PS5 payload that logs SoC temperature, CPU temperature and fan duty to CSV, with a live dashboard in your browser. Originally Built for thermal testing after converting a PS5 from liquid metal to PTM7950.
+A read-only PS5 payload that logs SoC temperature, CPU temperature and fan duty to CSV, with a live dashboard in your browser. Originally built for thermal testing after converting a PS5 from liquid metal to PTM7950.
 
 It only reads sensors. It does not control the fan, change clocks or write system settings.
+
+## Download
+
+Grab `ps5-thermal-logger.elf` from the [Releases page](https://github.com/Retroteck/ps5-ptm-logger/releases/latest). You only need to build it yourself if you want to change the code.
 
 ## Features
 
@@ -14,6 +18,9 @@ It only reads sensors. It does not control the fan, change clocks or write syste
 ## Requirements
 
 - A PS5 that can already load ELF payloads
+
+Only needed if you build it yourself:
+
 - [ps5-payload-dev SDK](https://github.com/ps5-payload-dev/sdk), installed at `/opt/ps5-payload-sdk` by default
 - `make` and `python3`
 
@@ -33,7 +40,7 @@ This produces `ps5-ptm-logger.elf`. To test the dashboard and CSV code on a PC w
 
 ## Usage
 
-1. Send `ps5-ptm-logger.elf` to the console with your usual ELF loader.
+1. Send `ps5-thermal-logger.elf` (or `ps5-ptm-logger.elf` if you built it yourself) to the console with your usual ELF loader.
 2. Open `http://<PS5-IP>:9090/` and click **Start logging**.
 3. Click **Stop logging**, then **Download latest CSV**.
 
