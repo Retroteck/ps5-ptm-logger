@@ -69,7 +69,6 @@ A failed reading is left as an empty cell.
 ## Notes
 
 - Fan duty is what the console is commanding, not measured RPM.
-- These are the chip's internal sensors. Compare runs made with the same logger, firmware and conditions.
 - **There is no login on port 9090.** Use it on a trusted home network and never expose it to the internet.
 
 ## Tested on
