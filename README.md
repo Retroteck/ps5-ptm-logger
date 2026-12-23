@@ -82,4 +82,4 @@ CFI-1215A
 
 ## License
 
-GPL-3.0-only. The original V1 source is in `legacy/` for reference.
+GPL-3.0-only
