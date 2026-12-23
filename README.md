@@ -1,6 +1,6 @@
 # PS5 PTM Logger
 
-A read-only PS5 payload that logs SoC temperature, CPU temperature and fan duty to CSV, with a live dashboard in your browser. Built for thermal testing after converting a PS5 from liquid metal to PTM7950.
+A read-only PS5 payload that logs SoC temperature, CPU temperature and fan duty to CSV, with a live dashboard in your browser. Originally Built for thermal testing after converting a PS5 from liquid metal to PTM7950.
 
 It only reads sensors. It does not control the fan, change clocks or write system settings.
 
